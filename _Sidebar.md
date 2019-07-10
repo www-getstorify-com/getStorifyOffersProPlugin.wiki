@@ -2,3 +2,4 @@
 
 * [Home](https://github.com/www-getstorify-com/getStorifyOffersProPlugin/wiki)
 * [Getting Started](https://github.com/www-getstorify-com/getStorifyOffersProPlugin/wiki/Getting-Started)
+* [Google API Key](https://github.com/www-getstorify-com/getStorifyOffersProPlugin/wiki/Google-API-Key)
