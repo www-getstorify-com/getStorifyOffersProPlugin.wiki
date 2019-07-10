@@ -1,1 +1,1 @@
-Welcome to the getStorifyOffersProPlugin wiki!
+## Welcome to the getStorifyOffersProPlugin wiki!
