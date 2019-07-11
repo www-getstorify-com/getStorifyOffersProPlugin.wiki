@@ -23,3 +23,7 @@ Note the store page slug. We will need it when we set the pages in the **getStor
 After creating your offer and store pages go to **getStorify Offers Pro Plugin Configurations** page by clicking on **Settings > getStorify Offers Pro Plugin**.
 
 Scroll down to **Pages** section and fill in the **Offer Page Slug:** field with your offer page slug i.e. **offer**. And fill in the **Store Page Slug:** field with your store page slug i.e. **store**.
+
+Now click the **Save** button. After saving the changes go to **Settings > Permalinks** page and click the **Save** button.
+
+Note! Do check on the **Permalinks** page under the **Common Settings** the **Post name** is selected.
