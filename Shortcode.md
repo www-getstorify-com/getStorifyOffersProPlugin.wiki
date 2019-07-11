@@ -1,1 +1,1 @@
-.
+Place the shortcode **[getstorifyoffersplugin_shortcode]** on the page where you want to display your stores and offers.
