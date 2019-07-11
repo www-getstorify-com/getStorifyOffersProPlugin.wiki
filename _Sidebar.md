@@ -12,3 +12,4 @@
 ### Sample
 
 * [Sample page to list all offers](https://github.com/www-getstorify-com/getStorifyOffersProPlugin/wiki/Sample-page-to-list-all-offers)
+* [Sample page to list popular offers](https://github.com/www-getstorify-com/getStorifyOffersProPlugin/wiki/Sample-page-to-list-popular-offers)
