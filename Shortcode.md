@@ -51,3 +51,5 @@ Set the `view` attribute to `store_offer_items` to fetch all the items of a sele
 ```
 [getstorifyoffersplugin_shortcode view="store_offer_items"]
 ```
+
+You will also find configurations on the **getStorify Offers Pro Plugin Configurations** page on your WordPress website when you install this plugin and log in to your admin dashboard.
