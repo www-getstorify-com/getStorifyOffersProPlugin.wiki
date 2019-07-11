@@ -16,3 +16,4 @@
 * [Sample page to list all stores](https://github.com/www-getstorify-com/getStorifyOffersProPlugin/wiki/Sample-page-to-list-all-stores)
 * [Sample page to list all stores with offers](https://github.com/www-getstorify-com/getStorifyOffersProPlugin/wiki/Sample-page-to-list-all-stores-with-offers)
 * [Sample page to list all offers of a selected store](https://github.com/www-getstorify-com/getStorifyOffersProPlugin/wiki/Sample-page-to-list-all-offers-of-a-selected-store)
+* [Sample page to list all items of a selected offer of a store](https://github.com/www-getstorify-com/getStorifyOffersProPlugin/wiki/Sample-page-to-list-all-items-of-a-selected-offer-of-a-store)
