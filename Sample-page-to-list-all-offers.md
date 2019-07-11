@@ -25,4 +25,4 @@ Use the `offer_per_page` attribute to control the number of offers you want to s
 
 The `offer_per_page` attribute takes integer values.
 
-By default, 10 offers will be shown per page and max value that can be set to `offer_per_page` is 20.
+By default, 10 offers will be shown per page and max value that can be set for `offer_per_page` is 20.
