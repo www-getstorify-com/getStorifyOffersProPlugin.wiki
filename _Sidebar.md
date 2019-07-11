@@ -8,3 +8,7 @@
 
 * [Pages](https://github.com/www-getstorify-com/getStorifyOffersProPlugin/wiki/Pages)
 * [Shortcode](https://github.com/www-getstorify-com/getStorifyOffersProPlugin/wiki/Shortcode)
+
+### Sample
+
+*
